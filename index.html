@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>マイプロフィール</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 遊び心のある、自信たっぷりのプレイヤー紹介
+   IDEA: 対戦ゲームのプレイヤーカード／リザルト画面
+   PICTURE: 雪山を滑るシルエットと、ランク章が並ぶカード
+   COLOUR and TYPE: 雪白の地、深いインク、ホットな朱色1色／Dela Gothic One + Zen Kaku Gothic New
+   LAYOUT: ヒーロー帯 → ランク → 趣味 → 投資 → 強み、600px未満で1列 */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fa,#0e141b);--card:light-dark(#ffffff,#18212b);--ink:light-dark(#111820,#eef3f7);--sub:light-dark(#55616d,#9fb0bf);--line:light-dark(#dde4ea,#2a3542);--hot:light-dark(#ff4a1c,#ff6a3d);--sky:light-dark(#cfe6f3,#1b2c3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:20px}
+.note{font-size:13px;color:var(--sub)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sky);padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:end}
+.hero h1{font-size:clamp(36px,6vw,56px)}
+.hero p{max-width:34em;margin:16px 0 24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(28px,4vw,56px)}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}
+.scene{position:relative;aspect-ratio:16/10;width:100%}.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rider{animation:ride 6s ease-in-out infinite;transform-origin:center}
+@keyframes ride{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,8px)}}
+@media(max-width:600px){.hgrid{grid-template-columns:1fr}.tags{margin-bottom:8px}}
+</style>
+<header class="band hero">
+  <div class="wrap hgrid">
+    <div>
+      <p style="margin:0 0 12px"><span class="tag" style="display:inline-block">22歳・12月6日生まれ</span></p>
+      <h1>勝ち筋を読む<br>マルチプレイヤー</h1>
+      <p>対戦ゲームでジャンルを問わず上位ランク。競馬・株トレードで読みを磨き、週末は雪山へ。推しの応援も欠かさない。</p>
+      <div class="tags">
+        <span class="tag">対戦ゲーム</span><span class="tag">スノーボード</span><span class="tag">競馬</span><span class="tag">株トレード</span><span class="tag">乃木坂46 推し活</span><span class="tag">ヨルシカ</span><span class="tag">縛りプレイ</span>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7e4ee"/></linearGradient>
+          <linearGradient id="mt2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fb6c8"/><stop offset="1" stop-color="#6f8aa0"/></linearGradient>
+        </defs>
+        <polygon points="0,400 150,150 250,250 380,70 520,230 640,140 640,400" fill="url(#mt2)" opacity=".55"/>
+        <polygon points="380,70 342,130 362,124 380,140 398,122 420,132" fill="#fff"/>
+        <polygon points="150,150 126,190 150,182 172,192" fill="#fff"/>
+        <path d="M0,400 L0,260 C140,240 260,300 380,250 C470,214 560,230 640,200 L640,400 Z" fill="url(#mt)"/>
+        <path d="M120,330 C220,300 300,320 400,268" stroke="#b8c9d6" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <g class="rider" transform="translate(420 236) rotate(-18)">
+          <rect x="-46" y="22" width="92" height="10" rx="5" fill="#ff4a1c"/>
+          <rect x="-46" y="29" width="92" height="3" rx="1.5" fill="#b8320f"/>
+          <path d="M-18,22 L-10,-6 L8,-6 L18,22 Z" fill="#111820"/>
+          <rect x="-14" y="-40" width="26" height="36" rx="8" fill="#1d6fa3"/>
+          <path d="M12,-34 L40,-50" stroke="#1d6fa3" stroke-width="9" stroke-linecap="round"/>
+          <path d="M-12,-32 L-38,-14" stroke="#1d6fa3" stroke-width="9" stroke-linecap="round"/>
+          <circle cx="0" cy="-54" r="13" fill="#111820"/>
+          <rect x="-4" y="-60" width="18" height="8" rx="4" fill="#ff4a1c"/>
+        </g>
+        <g fill="#fff" opacity=".9"><circle cx="360" cy="276" r="5"/><circle cx="346" cy="284" r="3.5"/><circle cx="334" cy="290" r="2.5"/></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.ranks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px}
+.rk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.rk b{display:block;font-size:14px;color:var(--sub);font-weight:500}
+.rk span{font-family:"Dela Gothic One",sans-serif;font-size:24px;line-height:1.2;white-space:nowrap}
+.lad{display:flex;align-items:center;gap:4px;margin:14px 0 6px;height:18px}
+.lad i{flex:1;height:10px;border-radius:3px;opacity:.2}
+.lad i.on{opacity:.6}
+.lad i.me{opacity:1;height:18px;box-shadow:0 0 0 2px var(--card),0 0 0 3px var(--ink)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:2px}
+.ends{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--sub)}
+.pos{font-size:14px;margin-top:8px}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>対戦ゲームの最高ランク</h2>
+    <p class="note" style="margin:-10px 0 18px">各ゲームのランク区分を下から順に並べ、到達した区分を枠で囲っています（2026年12月時点の区分）。色はランク名から連想する金属や宝石の色で、公式アイコンの色ではありません。</p>
+    <div class="ranks" id="ranks"></div>
+  </div>
+</section>
+
+<style>
+.hob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.hc h3{margin:0 0 6px;font-size:20px}
+.hc p{margin:0;color:var(--sub)}
+.gear{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.gear li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:8px;font-size:15px}
+.gear li em{font-style:normal;color:var(--sub)}.gear li strong{text-align:right}
+.ic{width:40px;height:40px;margin-bottom:10px}
+@media(max-width:860px){.hob{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>趣味</h2>
+    <div class="hob">
+      <article class="hc">
+        <svg class="ic" viewBox="0 0 40 40"><path d="M4 32 L16 12 L22 22 L28 14 L36 32 Z" fill="var(--sky)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><rect x="8" y="30" width="26" height="4" rx="2" fill="var(--hot)"/></svg>
+        <h3>スノーボード</h3>
+        <p>7シーズン目。基本は国内だが、スイスやニュージーランドでも滑った経験あり。</p>
+        <ul class="gear">
+          <li><em>スノボ歴</em><strong>7シーズン目</strong></li>
+          <li><em>滑る日数</em><strong>1シーズン20〜30日</strong></li>
+          <li><em>スタンス</em><strong>レギュラー</strong></li>
+          <li><em>練習中の技</em><strong>B3（バックサイド360）</strong></li>
+          <li><em>海外</em><strong>スイス、ニュージーランド</strong></li>
+        </ul>
+        <ul class="gear">
+          <li><em>板</em><strong>NOVEMBER Mountain Fox（27モデル）</strong></li>
+          <li><em>バインディング</em><strong>FLUX</strong></li>
+          <li><em>ブーツ</em><strong>DEELUXE</strong></li>
+        </ul>
+      </article>
+      <article class="hc">
+        <svg class="ic" viewBox="0 0 40 40"><path d="M8 30 C10 20 14 14 22 12 L28 8 L30 14 C34 18 34 24 30 26 L26 22 L22 30 Z" fill="var(--sky)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><circle cx="26" cy="13" r="1.6" fill="var(--ink)"/></svg>
+        <h3>競馬</h3>
+        <p>最近ハマっている趣味。レースを予想して、結果で答え合わせ。</p>
+      </article>
+      <article class="hc">
+        <svg class="ic" viewBox="0 0 40 40"><path d="M20 34 L6 20 A8 8 0 0 1 20 10 A8 8 0 0 1 34 20 Z" fill="var(--hot)" opacity=".85"/><path d="M28 6 L30 10 L34 11 L31 14 L32 18 L28 16 L24 18 L25 14 L22 11 L26 10 Z" fill="var(--ink)"/></svg>
+        <h3>乃木坂46 推し活</h3>
+        <p>最近の趣味。</p>
+        <ul class="gear">
+          <li><em>推し</em><strong>川﨑桜（5期生）</strong></li>
+          <li><em>推し</em><strong>長嶋凛桜（6期生）</strong></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.mus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.mc b{display:block;font-size:14px;color:var(--sub);font-weight:500;margin-bottom:8px}
+.mc ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mc li{font-size:19px;font-weight:700}
+.mc small{font-size:13px;color:var(--sub);font-weight:500}
+@media(max-width:760px){.mus{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>好きな音楽・配信者</h2>
+    <div class="mus">
+      <div class="mc"><b>アーティスト</b><ul><li>Orangestar</li><li>ヨルシカ</li><li>乃木坂46</li></ul></div>
+      <div class="mc"><b>歌い手</b><ul><li>めありー</li></ul></div>
+      <div class="mc"><b>VTuber</b><ul><li>天宮こころ <small>（にじさんじ）</small></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.inv{background:var(--ink);color:var(--bg)}
+.inv .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px);align-items:center}
+.inv h2{margin:0}.inv p{margin:0;font-size:17px;opacity:.85}
+.spark{width:100%;height:90px;display:block}
+@media(max-width:600px){.inv .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band inv">
+  <div class="wrap">
+    <div>
+      <h2>株トレード</h2>
+      <p style="margin-top:12px">株の売買を自分で判断して行っている。</p>
+    </div>
+    <svg class="spark" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,70 L40,62 L70,68 L110,48 L140,55 L180,38 L210,44 L250,26 L290,34 L330,18 L360,24 L400,10" fill="none" stroke="var(--hot)" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    </svg>
+  </div>
+</section>
+
+<style>
+.str{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;border-left:6px solid var(--hot)}
+.st h3{margin:0 0 6px;font-size:19px}.st p{margin:0;color:var(--sub)}
+@media(max-width:700px){.str{grid-template-columns:1fr}}
+footer{padding:24px max(5vw,16px) 40px;text-align:center}
+</style>
+<style>
+.rule{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:clamp(16px,3vw,36px);align-items:start}
+.year{background:var(--hot);color:#fff;border-radius:16px;padding:22px}
+.year b{display:block;font-size:14px;opacity:.9;font-weight:500}
+.year span{font-family:"Dela Gothic One",sans-serif;font-size:clamp(26px,3.4vw,34px);line-height:1.2}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:700}
+@media(max-width:700px){.rule{grid-template-columns:1fr}}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>自分ルール（縛り）</h2>
+    <p style="margin:-10px 0 18px">本人いわく「プライドが高い、縛りが好き」。年単位の縛りに加えて、毎月いろいろな縛りに挑戦している。</p>
+    <div class="rule">
+      <div class="year"><b>2026年の縛り</b><span>ジュース禁止</span></div>
+      <div>
+        <p class="note" style="margin:0 0 10px">これまでの月ごとの縛り</p>
+        <div class="chips"><span class="chip">コンビニ禁止</span><span class="chip">グルテンフリー</span><span class="chip">1日1回インスタ投稿</span><span class="chip">毎日5km歩く</span><span class="chip">インスタント禁止</span><span class="chip">お菓子禁止</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>見えてくる強み・傾向</h2>
+    <p class="note" style="margin:-10px 0 18px">ここは本人の話をもとにしたClaudeの読み取りです。</p>
+    <div class="str" id="str"></div>
+  </div>
+</section>
+<footer class="note">2026年12月時点のプロフィール</footer>
+
+<script>
+{
+const games=[
+  {g:"クラッシュ・ロワイヤル（ランク戦）",r:"天界",t:["リーグ1","リーグ2","リーグ3","リーグ4","リーグ5","リーグ6","天界"],i:6},
+  {g:"スプラトゥーン3（ウデマエ）",r:"X",t:["C帯","B帯","A帯","S","S+","X"],i:5,x:"S+0以上でXマッチに参加し、Xパワーで競う区分"},
+  {g:"ストリートファイター6",r:"ダイヤ1",t:["ルーキー","アイアン","ブロンズ","シルバー","ゴールド","プラチナ","ダイヤ","マスター","ハイマスター","グランドマスター","アルティメットマスター","レジェンド"],i:6},
+  {g:"Apex Legends",r:"ダイヤ3",t:["ルーキー","ブロンズ","シルバー","ゴールド","プラチナ","ダイヤ","マスター","プレデター"],i:5},
+  {g:"ブロスタ（ガチバトル）",r:"レジェンド2",t:["ブロンズ","シルバー","ゴールド","ダイヤモンド","エリート","レジェンド","マスター","プロ"],i:5},
+  {g:"GeoGuessr（ランクデュエル）",r:"シルバー",t:["ブロンズ","シルバー","ゴールド","マスター","チャンピオン"],i:1},
+  {g:"VALORANT",r:"ブロンズ",t:["アイアン","ブロンズ","シルバー","ゴールド","プラチナ","ダイヤ","アセンダント","イモータル","レディアント"],i:1}
+];
+const C={"ルーキー":"#9aa3ad","アイアン":"#6b7178","ブロンズ":"#b0703c","シルバー":"#a7b3bf","ゴールド":"#e0b43a","プラチナ":"#38b6ac","ダイヤ":"#4fa8ea","ダイヤモンド":"#4fa8ea","エリート":"#8c6ad8","レジェンド":"#e0483a","マスター":"#a24fd1","ハイマスター":"#c84fb0","グランドマスター":"#d9467a","アルティメットマスター":"#e0483a","プレデター":"#c2272d","プロ":"#2b2f36","アセンダント":"#2fae6d","イモータル":"#b3364a","レディアント":"#f2c94c","天界":"#8c6ad8","C帯":"#9aa3ad","B帯":"#38b6ac","A帯":"#4fa8ea","S":"#a24fd1","S+":"#d9467a","X":"#e0b43a","チャンピオン":"#e0483a"};
+const LG=["#9aa3ad","#a7b3bf","#e0b43a","#38b6ac","#4fa8ea","#a24fd1"];
+const col=(n,k)=>C[n]||LG[k%LG.length];
+document.getElementById("ranks").innerHTML=games.map(x=>{
+  x.r=`<i class="dot" style="background:${col(x.t[x.i],x.i)}"></i>${x.r}`;
+  const segs=x.t.map((n,k)=>`<i title="${n}" style="background:${col(n,k)}" class="${k<x.i?'on':k===x.i?'me':''}"></i>`).join("");
+  const top=x.i===x.t.length-1?"最上位リーグ":`${x.t.length}段階中 下から${x.i+1}段階目`;
+  return `<div class="rk"><b>${x.g}</b><span>${x.r}</span><div class="lad" aria-label="${x.t.join('・')}">${segs}</div><div class="ends"><span style="font:inherit">${x.t[0]}</span><span style="font:inherit">${x.t[x.t.length-1]}</span></div><div class="pos">${top}${x.x?'<br><small class="note">'+x.x+'</small>':''}</div></div>`;
+}).join("");
+const str=[
+  ["上達が速い","FPS、格闘ゲーム、モバイル対戦と、求められる力が違うジャンルで上位ランクに届いている。新しいものでもコツをつかんで伸ばせるタイプ。"],
+  ["不確実な中での判断が好き","ランク戦、競馬、株トレードはどれも、読みを立てて判断し、結果が数字で返ってくるもの。勝ち負けがはっきり出る環境で燃えるタイプかも。"],
+  ["ハマったら本気","スノボは7シーズン続け、海外の雪山まで滑りに行く。道具も最新モデルでブランドを決めてそろえている。"],
+  ["決めたルールをやり切る","ジュース禁止を1年続けながら、毎月別の縛りにも挑戦。自分で課した条件を守ることにプライドを持っていそう。"],
+  ["楽しみ方の幅が広い","頭を使うもの（ゲーム・競馬・株）、体を動かすもの（スノボ）、応援するもの（推し活）がそろっていて偏りがない。"]
+];
+document.getElementById("str").innerHTML=str.map(([h,p])=>`<div class="st"><h3>${h}</h3><p>${p}</p></div>`).join("");
+}
+</script>
+</body>
+</html>
